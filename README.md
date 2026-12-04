@@ -4,10 +4,10 @@
 
 **Graph algorithms, dynamic programming, greedy methods and a simple traffic predictor applied to a 25-location model of Greater Cairo — with a Tkinter GUI, a CLI and a test suite.**
 
+[![tests](https://github.com/yomnaElmenawy/AlgoritmProject/actions/workflows/tests.yml/badge.svg)](https://github.com/yomnaElmenawy/AlgoritmProject/actions/workflows/tests.yml)
 [![Python](https://img.shields.io/badge/Python-3.8+-3776AB?style=flat-square&logo=python&logoColor=white)](https://python.org)
 [![NetworkX](https://img.shields.io/badge/NetworkX-graphs-4C72B0?style=flat-square)](https://networkx.org)
 [![Matplotlib](https://img.shields.io/badge/Matplotlib-plots-11557C?style=flat-square)](https://matplotlib.org)
-[![Tests](https://img.shields.io/badge/tests-21%20passing-brightgreen?style=flat-square)](#-tests)
 
 [Overview](#-overview) · [Algorithms](#-algorithms) · [Structure](#-project-structure) · [Setup](#-setup) · [Tests](#-tests) · [Demo](#-demo--report)
 
